@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29 10:49",
+ "updated": "2026-11-30 11:22",
  "version": "v2026.10.25-2",
  "tabs": [
   {
@@ -23,10 +23,17 @@
    ],
    "items": [
     {
-     "title": "デジコン６ - TBSテレビ",
-     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9TdHhnT1NYbXZxVGhMYlBkZEtHcVJ1MlZFNzdCNlRmc1FYeGV4MGk2LUJNdnJsaEluek1UaU1yRXFWcE1LdW9Sam4xZmRQUEZ2cjI4UExB?oc=5",
+     "title": "【予告】初解禁！15秒ティザー映像！1月13日スタート - TVer",
+     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBuaVJiQnQ0TW1uWVhZSFZGbXM0MmdHRGhLS0g2azAyazZDSTdnZ2dsMWNiM0dCZGhCZ2V4ODE5SXJpZWZOWTNUb1poTQ?oc=5",
      "date": "11/29",
-     "first_seen": "2026-11-29",
+     "first_seen": "2026-11-30",
+     "new": true
+    },
+    {
+     "title": "中国EV 日本投入の最前線 - TVer",
+     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFB2U01EMHhCd05LaGtCZlE4b0xDMmdibHRDXzRwQnh0MlhRLVNtMThyUl9yNzVhaDZ2QWd2NHo3LUhiR1VGbTN5TFE3aw?oc=5",
+     "date": "11/29",
+     "first_seen": "2026-11-30",
      "new": true
     },
     {
@@ -37,22 +44,29 @@
      "new": true
     },
     {
-     "title": "ジョブチューン★今夜「ガスト×バーミヤン×夢庵」和洋中ファミレス一斉ジャッジ [字] - TBSテレビ",
-     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBwWjR4TENyUThOelE0NXVfeXRYdU96MVEyak9qMU90RXhfSFdiOUlkSFoxakRZRE93cWdlTzAxdWlFMG9EWk1QYU5zYzhzdjdFeXV3Njhn?oc=5",
+     "title": "配信休止 12月6日 リアルタイム配信 配信休止｜TBS｜見逃し無料配信はTVer！人気の動画見放題 - TVer",
+     "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBqZ3BJUHc0SEFtdTJOTFhreFFQZm9UYnZtTWp1dDE5bHZIcGhDQXJxamNMdEVCdXRHTlByVERUQjZCczhvWUI0dUV3MnVoZw?oc=5",
      "date": "11/28",
-     "first_seen": "2026-11-29",
+     "first_seen": "2026-11-30",
+     "new": true
+    },
+    {
+     "title": "情熱大陸 12月6日 リアルタイム配信 情熱大陸｜TBS｜見逃し無料配信はTVer！人気の動画見放題 - TVer",
+     "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1uRl9aRnV2ZmQ4eS1MVmhYVjF1WkxjNVJMY0VIcEF2dUJ0TUZtTVFGYXlfaFYwWm90QWJQRkdEZjlUTFBHcHd5VTViT3gwUQ?oc=5",
+     "date": "11/28",
+     "first_seen": "2026-11-30",
+     "new": true
+    },
+    {
+     "title": "リアルタイム配信予定の番組は「TBS系」タブよりご確認いただけます。 - TVer",
+     "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5jSlNZX2xBMVk5MXRIMVYwZ3dFelN1SE5mMUJxUjRoMnF2X3BXM2tEWExkLUxoYzVLMjZfcktySUN1VkxlY1VXMm9kQzFNQQ?oc=5",
+     "date": "11/28",
+     "first_seen": "2026-11-30",
      "new": true
     },
     {
      "title": "王様のブランチ 11月28日(土)放送分 BOOK特集『石の刃』｜バラエティ｜見逃し無料配信はTVer！人気の動画見放題 - TVer",
      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1yRDVWZWtqeExNNzJLMVZSMGVQSUZRcDVyeTJDXzhyUWpKTWZNcnI5MndJNnBYQW5NRUQ0SVpXdWFsQnFzZTJGRTNGbw?oc=5",
-     "date": "11/28",
-     "first_seen": "2026-11-29",
-     "new": true
-    },
-    {
-     "title": "世界の秘境で大発見！日本食堂第28弾！波瀾万丈の人生ドラマ - TVer",
-     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1ySGwwdlNaM29BLTlON0lXZUVQdlZwaHY2X2R5QlZXcU80OHBzNlJqejR0TnBRMmpUZkxXdFBpVy01LW01Q1pXb2JQOA?oc=5",
      "date": "11/28",
      "first_seen": "2026-11-29",
      "new": true
@@ -65,13 +79,6 @@
      "new": true
     },
     {
-     "title": "王様のブランチ [字] 長澤まさみ＆柄本佑＆石橋静河が豪華生出演▽冬に行きたい秋田県 - TBSテレビ",
-     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBCUUo2VHlCNkZWS0dNTXlCVHFBOEgwYWJ6VVZEWTAzRk1HYS1SSVlCTEF1aGs5RHRQczBRX2d5SlRQTVdpZEFpUEZaTkFReDdUNHVBMzdn?oc=5",
-     "date": "11/28",
-     "first_seen": "2026-11-29",
-     "new": true
-    },
-    {
      "title": "『ライオンの隠れ家』『妻、小学生になる。』『この恋あたためますか』など名作ドラマ30タイトル超えを無料動画配信サービス「TVer」「TBS FREE」で期間限定配信! - TBSテレビ",
      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBMemFuUEJETVlaNFROcDhPc3pwZkoyOTVsY0t5MXVRTkdMeEZHRlZDbkFSZHBDYjQ3b0VJVVJjMW1rS3pSbjctT1paRjFLLW9MN1dTQ244MUpnUkItdVE?oc=5",
      "date": "11/28",
@@ -79,17 +86,10 @@
      "new": true
     },
     {
-     "title": "『ライオンの隠れ家』『妻、小学生になる。』などTBSドラマ30作品超をTVerで無料配信！ - エンタのおはなし",
-     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9NWUZYNFNQREgyYkJYQXA5OVlESTRTMkVELUYyUnFsNzJaTENRLWNSSF9RQlhDSUZaenZfelRuQTNOX2NVd0R5VWdsdw?oc=5",
+     "title": "TBSドラマ30作品超がTVerで限定配信、小芝風花・磯村勇斗・柳楽優弥・坂東龍汰の過去作など（映画ナタリー） - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1IX1ZyWUV6bzRxVkNvMUlDODB1Ym1xQ1N4QU5YRVNKaFVOMFJjRDlqaVdicFdaMWJDa09rVDhHNmdodnRQeEV5TkJ4a2YxMHJzOVlpaHVUYmdOZG5EVGZpMUlKdEpSN3ZPSFdnWS1XcEp1ZlNHWHBLRUZjWmZlRFU?oc=5",
      "date": "11/28",
-     "first_seen": "2026-11-29",
-     "new": true
-    },
-    {
-     "title": "TBSドラマ30作品超がTVerで限定配信、小芝風花・磯村勇斗・柳楽優弥・坂東龍汰の過去作など - ナタリー",
-     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBTd3JkeTVLN3IwQmVoemdpUWd4TkNrLXh6c2E1eHI4TE9HUnpwclhGZkt5anFOcnlwY21RSzZ4TGZpb2dBSXpPbVpQUQ?oc=5",
-     "date": "11/28",
-     "first_seen": "2026-11-29",
+     "first_seen": "2026-11-30",
      "new": true
     },
     {
@@ -97,6 +97,13 @@
      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5uZXdPb0RpYXRNYWpXdWM0TWlQY3JfRnpJa1FlNThsd0p0VGdPNHJpUFVDVkR6R2M4bnVRWURHMlVTQ2NZejJFTlpJcw?oc=5",
      "date": "11/28",
      "first_seen": "2026-11-29",
+     "new": true
+    },
+    {
+     "title": "報道特集 [字] - TBSテレビ",
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1EcGN4N2Q1TFk5ME16eUFJLVFpMG9LTmc1cnBRTm12N0k1TXhCaXhoSVlwdEVIZThYbUpWb1pjMExCMXhHTG9DRzdiLXZiUUU2WnJDbGRR?oc=5",
+     "date": "11/28",
+     "first_seen": "2026-11-30",
      "new": true
     },
     {
@@ -114,17 +121,10 @@
      "new": true
     },
     {
-     "title": "まめとむぎ 11月27日(金)放送分 #9 不倫相手の妻が店に来た！｜ドラマ｜見逃し無料配信はTVer！人気の動画見放題 - TVer",
-     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBpNlo2UXdzQk9QU2tjRUYwTWl5TGRHQV8zd3l5OTVvRzgxVi1ZR0xMc2VQYlBPSXAtS2RtbTdUYThpREFZSjg4YUUtaw?oc=5",
-     "date": "11/28",
-     "first_seen": "2026-11-29",
-     "new": true
-    },
-    {
-     "title": "不毛地帯 2009年放送 第10話 恋と野望｜ドラマ｜見逃し無料配信はTVer！人気の動画見放題 - TVer",
-     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5iZDRINGFkU2xqOUpDVEdFZEJQcXpFYzhQd1l3U0hRdmR6ZU9aMjFIM3M3cUo2ckkwckpyeUM3ZWtndVRMYUJTYWdmYw?oc=5",
-     "date": "11/28",
-     "first_seen": "2026-11-29",
+     "title": "ドラマ＆映画曲SP★VIVANT俳優＆役所広司初登場！㊙映像大公開 - TVer",
+     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE50aDBkcXhSeHRPeEdZRjlWd1lESmlPQmZoRWVINkxoUGlCczhXdkgyVTRLcjZTUjc0bkgyM0xLRm1HRmNmUXJma3Jwcw?oc=5",
+     "date": "11/27",
+     "first_seen": "2026-11-30",
      "new": true
     }
    ],
@@ -198,10 +198,10 @@
        "genre": "サイエンス"
       },
       {
-       "time": "20:00",
-       "title": "【ゲスト：堀江瞬】高塚智人のくじメイト特番2026　～謎の家政婦男子に癒される編～",
-       "link": "https://live.nicovideo.jp/watch/lv351801686",
-       "genre": "サイエンス"
+       "time": "22:00",
+       "title": "【ラジオ】カカロニのグレーな夜",
+       "link": "https://live.nicovideo.jp/watch/lv351776606",
+       "genre": "航空自衛隊"
       }
      ]
     },
@@ -286,72 +286,6 @@
     }
    ],
    "days": [
-    {
-     "date": "2026-11-29",
-     "label": "11月29日(日)",
-     "items": [
-      {
-       "title": "13時間ベンガジの秘密の兵士",
-       "genre": "映画",
-       "len": "138分"
-      },
-      {
-       "title": "マッチングの神様 -結婚実験リアリティ- シーズン3",
-       "genre": "その他",
-       "len": "32話"
-      },
-      {
-       "title": "怪奇！アンビリーバブル 投稿！呪縛寫眞24",
-       "genre": "その他",
-       "len": "54分"
-      },
-      {
-       "title": "無主の城～AIに支配されたゾンビの街～",
-       "genre": "ドラマ",
-       "len": "24話"
-      },
-      {
-       "title": "真実を追う男",
-       "genre": "ドラマ",
-       "len": "2話"
-      },
-      {
-       "title": "税務調査官 窓際太郎の事件簿30",
-       "genre": "映画",
-       "len": "94分"
-      },
-      {
-       "title": "税務調査官 窓際太郎の事件簿31",
-       "genre": "映画",
-       "len": "94分"
-      },
-      {
-       "title": "税務調査官 窓際太郎の事件簿32",
-       "genre": "映画",
-       "len": "91分"
-      },
-      {
-       "title": "税務調査官 窓際太郎の事件簿33",
-       "genre": "映画",
-       "len": "96分"
-      },
-      {
-       "title": "税務調査官 窓際太郎の事件簿34",
-       "genre": "映画",
-       "len": "97分"
-      },
-      {
-       "title": "美男子江湖伝～SECRET OF LOVE～",
-       "genre": "ドラマ",
-       "len": "24話"
-      },
-      {
-       "title": "Ｘ-ＤＡＹ 黙示録",
-       "genre": "映画",
-       "len": "85分"
-      }
-     ]
-    },
     {
      "date": "2026-11-30",
      "label": "11月30日(月)",
