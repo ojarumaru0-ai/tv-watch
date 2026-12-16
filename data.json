@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16 00:13",
+ "updated": "2026-12-16 18:25",
  "version": "v2026.10.25-2",
  "tabs": [
   {
@@ -23,10 +23,10 @@
    ],
    "items": [
     {
-     "title": "冬の新ドラマ特集 - TVer",
-     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBCZ0c0Sm5QTzgybk8xOE1HTnZPWWF6TF83aVB3MzhjUUhYTWhRUXBHWDh4X1RvNi0tQUxNSjJVM25UbS10NlBiMTZqQ0xwdUJ3YkN5My0zMnhJSXVRbkRVWDNwc1M?oc=5",
-     "date": "12/15",
-     "first_seen": "2026-12-14",
+     "title": "【マーベル】【アベンジャーズ】「マーベル・スタジオ インフィニティ・サーガ コンサート・エクスペリエンス 2026」を大特集！（＃67） - TVer",
+     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1vRVVBOHl1V1NFczZNUm94eHd2RExCMnU4MFY2MTQzT3hGTmFMVDRSdXRSNTYxY055U0UxUGxsN1pSMDBCc1l6UVlCcw?oc=5",
+     "date": "12/16",
+     "first_seen": "2026-12-16",
      "new": true
     },
     {
@@ -46,13 +46,6 @@
     {
      "title": "最新“かけ算”鍋＆大掃除グッズ特集！紅しょうがは岐阜・海津市へ - TVer",
      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFByRGNMVHRBTHhXWERUUDY1Njl6S0VZS2ZzREdtbnpmLXRheVFHTHgyemM2RnFlZ09SdGszVlpyVk5PQ21iZndOUGZrRQ?oc=5",
-     "date": "12/15",
-     "first_seen": "2026-12-16",
-     "new": true
-    },
-    {
-     "title": "第4話 飛行訓練開始！初のコックピットで・・・ - TVer",
-     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5TV2RTa29RWllFUzQ0T2pCc0dGWVFkZkVBVkZZZXVncXBNS1N3ZFh3dDNtUmplT2hwUVh1d3R6bG8wRGVFNkc0QnNPSQ?oc=5",
      "date": "12/15",
      "first_seen": "2026-12-16",
      "new": true
@@ -93,6 +86,13 @@
      "new": true
     },
     {
+     "title": "冬の新ドラマ特集 - TVer",
+     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBNaDE3Z2R0TDNscEZlQWNPckFlNml6QUNDd1dnUE1hTXVuNFF1Q0pzUkF4elVDOFY4V0ozc2pzREFZc3pDZGIwUVdJM1RvLTk4OWc?oc=5",
+     "date": "12/14",
+     "first_seen": "2026-12-14",
+     "new": true
+    },
+    {
      "title": "冬の新ドラマ特集 火曜 | 見逃し無料配信はTVer！人気の動画見放題 - TVer",
      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1ETFpVNlh3dGhVTmFENXhFSS1Ua0JFNm11TTVZTll2Q3U4VmRweENicVFhcGx2dFhfVE9FSzhTUXVROXZoblN4aUpva2tFSDNJTDB1NF9vb2JlLWZxNEFHODZncTdXZw?oc=5",
      "date": "12/14",
@@ -114,15 +114,15 @@
      "new": true
     },
     {
-     "title": "TVerでテレ朝ドラマ特集、大泉洋「ちょっとだけエスパー」や阿部サダヲ「しあわせな結婚」無料配信 (映画ナタリー) - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPZ2VPOEdpTFE4N0dIa1NMRlF2SlA1SVdhSTlSU0RFX1gxNjZ6TWVCXzYzRGdkX2xHSTlGOVhxWWRhSUx4OUh5UVAzSUtsbTR0OXRqa2lRd21jdFBUdVJ1cy00YTF1eUpNdjhJQ2YyVFVzOVBHbVR5Z2lKNUFFV1RWX0tqbXo4LXNmSlVPM2Z3?oc=5",
+     "title": "テレ朝、初配信を含む全100番組以上がTVerで配信へ - ｄメニューニュース",
+     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOM21BTkduRDd2N05GX0o3cWtKemJ2Y0drY2FUNXk3Y04xRWdxSXY3ajFFZVE3cFpfMjBDamJPM0FIeEdpdEw3RFFxOUI4YkpiZUtHMmVka1FibFdfZW5uS3gydzI4OWxtdW9vOE41Y2hWR0xpZ0tjbjRNamR4STVvedIBhgFBVV95cUxNa0N0UEhuRUVxcWtwU2RwQjEyYXU4WGcwbDRtQmkwVlkyQTRGWXB2YS1OZDFwakw0OEdMY2lYejNMSTlYdXV0T3h6RFZfUVN0MnpQajY0VnRCS3RVTjRJUnNKNUZKaUdWblVxZk1INW9kTFhva2p0LUlGblNtUWNRLVhYdVp0QQ?oc=5",
      "date": "12/14",
-     "first_seen": "2026-12-14",
+     "first_seen": "2026-12-16",
      "new": true
     },
     {
-     "title": "TVerでテレ朝ドラマ特集、大泉洋「ちょっとだけエスパー」や阿部サダヲ「しあわせな結婚」無料配信（映画ナタリー） - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5tUHhBc2RuMy0zSFh5bVBpMDFDdXpGcmViQ21Pa1EyZzFyTTloNVFaV09vSzNUclhFLXAzZkZLY2thTFcwZi16cTE4T1ZFaVExbjJiOVB3WWVDTm4xVjJGd3JyanZzNDB4WWNuUWRFdzdUNTNkV3N5Q2pjUFg4QVk?oc=5",
+     "title": "TVerでテレ朝ドラマ特集、大泉洋「ちょっとだけエスパー」や阿部サダヲ「しあわせな結婚」無料配信 (映画ナタリー) - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPZ2VPOEdpTFE4N0dIa1NMRlF2SlA1SVdhSTlSU0RFX1gxNjZ6TWVCXzYzRGdkX2xHSTlGOVhxWWRhSUx4OUh5UVAzSUtsbTR0OXRqa2lRd21jdFBUdVJ1cy00YTF1eUpNdjhJQ2YyVFVzOVBHbVR5Z2lKNUFFV1RWX0tqbXo4LXNmSlVPM2Z3?oc=5",
      "date": "12/14",
      "first_seen": "2026-12-14",
      "new": true
